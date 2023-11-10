@@ -127,7 +127,8 @@ function createNewCard(title, link) {
     const cardDeleteButton = cardElement.querySelector('.button_type_delete');
 
     cardTitle.textContent = title;
-    cardImage.style.backgroundImage = `url("${link}")`;
+    // cardImage.style.backgroundImage = `url("${link}")`;
+    cardImage.src = link;
 
     cardLikeButton.addEventListener('click', () => {
     toggleLikeState(cardLikeButton);
